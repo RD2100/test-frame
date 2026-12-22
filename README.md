@@ -2,6 +2,26 @@
 
 基于成熟工具组合的自动化质量保障平台。**不重复造轮子，只做组合、适配、统一入口和报告归因。**
 
+## 定位
+
+- 为什么做：需要一套自动化质量保障组合；按本仓理念，不自研已有测试工具的能力，只做组合、适配、统一入口和报告归因（见下文「核心理念」与 [TOOL_SELECTION.md](TOOL_SELECTION.md)）。
+- 给谁用：RD2100 名下各业务项目（仓内示例为 FitTrack 健身微信小程序）的自动化测试与回归支撑。
+- 什么算做成：按 [VERIFY.md](VERIFY.md) / [QUALITY_CHECKLIST.md](QUALITY_CHECKLIST.md)，每个接入模块达到各自验收标准——核心用户路径有冒烟/回归脚本、脚本可在 CI 环境执行、失败结果可聚合归因。
+- 不做什么：不自研已有工具的测试能力，不重复造轮子；本仓只承担胶水层（配置统一、命令统一、任务编排、证据收集、结果聚合、缺陷归因、CI 调用）。
+
+## 现在
+
+- 状态：归档（历史线，当前无维护）。master 末次提交为 2026-05-22，此后无新提交；仓内未记录替代它的项目。
+- 下一步：归档仓不再迭代；后续测试能力由哪个仓/项目替代，待确认。
+- 已知坑：测试脚本绑定原开发机上的项目路径（具体路径见 [.gsd/PREFERENCES.md](.gsd/PREFERENCES.md)、[docs/fittrack-test-plan.md](docs/fittrack-test-plan.md)），脱离原环境无法直接运行；环境变量需复制 `.env.template` 为 `.env` 后填写（见 [SETUP.md](SETUP.md)）。
+
+## 入口
+
+- 时间线：[docs/时间线.md](docs/时间线.md)
+- 资料索引：[docs/资料索引.md](docs/资料索引.md)
+- 运行/验证：[SETUP.md](SETUP.md)、[VERIFY.md](VERIFY.md)
+- 关键文档：[TOOL_SELECTION.md](TOOL_SELECTION.md)、[ARCHITECTURE.md](ARCHITECTURE.md)、[INTEGRATION_PLAN.md](INTEGRATION_PLAN.md)、[PIPELINE.md](PIPELINE.md)
+
 ## 覆盖范围
 
 | 领域 | 工具 | 用途 |
